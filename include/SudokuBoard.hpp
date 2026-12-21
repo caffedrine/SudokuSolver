@@ -1,7 +1,7 @@
 /*  
  *  File      : SudokuBoard.hpp
  *  Created on: 16.10.2019
- *      Author: curiosul
+ *      Author: -
  */
 
 #ifndef _SUDOKUBOARD_H_
@@ -11,11 +11,11 @@
 #include <cstdint>
 #include <cstdlib>
 #include <iostream>
-
-#include <AnsiColors.h>
-#include <TimeUtils.h>
 #include <cstring>
-#include <Exception.h>
+
+#include "AnsiColors.h"
+#include "TimeUtils.h"
+#include "Exception.h"
 
 #define UNSOLVED_SYMBOL     '*'
 #define SUDOKU_MAX_SIZE     15

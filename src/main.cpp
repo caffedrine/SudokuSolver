@@ -1,7 +1,5 @@
 #include <stdio.h>
 #include <stdint.h>
-#include <TimeUtils.h>
-
 #include "SudokuBoard.hpp"
 
 const uint8_t BoardSize = 13;
